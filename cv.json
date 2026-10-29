@@ -1,0 +1,137 @@
+{
+  "name": "Lukáš Dadák",
+  "role": "Software Engineer",
+  "focus": [
+    "LLM Systems",
+    "GPU Performance"
+  ],
+  "phone": "+420 776 631 386",
+  "email": "lukas.dadax@gmail.com",
+  "github": "github.com/lukdmine",
+  "githubUrl": "https://github.com/lukdmine",
+  "summaryLead": "Software engineer and MSc student building LLM systems.",
+  "summaryRest": " Author of CACAO, an agentic CUDA kernel optimizer whose generated kernel outperformed the proposed llama.cpp kernel by up to 3×; building RAG features in production at Avenga. Background in GPU performance, systems programming and applied ML. Former competitive skiff sailor.",
+  "job": {
+    "title": "Software Engineer",
+    "org": "Avenga",
+    "dates": "Aug 2025 – Present",
+    "bullets": [
+      "Maintained and refactored a React/TypeScript frontend codebase, including CSS cleanup and library rewrites.",
+      "Implemented RAG-based features and image-processing components.",
+      "Worked across frontend and AI/ML-related functionality in a production software environment."
+    ]
+  },
+  "projects": [
+    {
+      "title": "CACAO — CUDA Agentic Coding Autotuning Optimizer",
+      "meta": "Bachelor thesis, June 2026 · ongoing research at FI MU · github.com/lukdmine/CACAO",
+      "bullets": [
+        "Agentic tree search where LLMs write CUDA kernels and their tuning spaces; validation, KTT autotuning and Nsight Compute profiling stay outside the model's control. Runs open-weight reasoning models unattended for up to 37 h.",
+        "Generated a fused Gated DeltaNet kernel for llama.cpp: 2.7–3.0× faster than the kernel then proposed for llama.cpp and ahead of vLLM's Triton kernel on an RTX 3090 (+5.5 % end-to-end prefill on Qwen3.8-27B); design adopted by the maintainer's fused kernel.",
+        "Scored 92–129 % of the best student kernel across six task/GPU cells of a GPU programming course (59–117 kernels each), ranking first on two, using an earlier version of the system and earlier open-weight models (Kimi k2.6, Qwen 3.5, GLM-5)."
+      ],
+      "url": "https://github.com/lukdmine/CACAO"
+    },
+    {
+      "title": "Battery recharging optimization with solar panels",
+      "meta": "Deployed in production",
+      "desc": "Modeled a battery charging strategy using machine learning and linear programming to optimize energy usage."
+    },
+    {
+      "title": "Neural network and CNN from scratch in Rust",
+      "meta": "Coursework · MUNI FI",
+      "desc": "Implemented neural network and convolutional network components without ML or linear algebra libraries."
+    }
+  ],
+  "school": "Masaryk University, Faculty of Informatics",
+  "degrees": [
+    {
+      "deg": "MSc",
+      "field": "Machine Learning and Artificial Intelligence",
+      "dates": "2026 – present"
+    },
+    {
+      "deg": "BSc",
+      "field": "Programming and Application Development",
+      "dates": "2023 – 2026"
+    }
+  ],
+  "skills": [
+    {
+      "key": "languages",
+      "label": "Languages",
+      "items": [
+        "Python",
+        "TypeScript",
+        "C",
+        "Java"
+      ]
+    },
+    {
+      "key": "llm_systems",
+      "label": "LLM systems",
+      "items": [
+        "agentic tool-use loops",
+        "LLM-driven code generation",
+        "RAG",
+        "validation and benchmarking of generated code"
+      ]
+    },
+    {
+      "key": "gpu",
+      "label": "GPU / Performance",
+      "items": [
+        "CUDA",
+        "kernel optimization",
+        "autotuning (KTT)",
+        "Nsight Compute",
+        "NVRTC"
+      ]
+    },
+    {
+      "key": "ml",
+      "label": "Machine learning",
+      "items": [
+        "PyTorch",
+        "computer vision",
+        "linear programming"
+      ]
+    },
+    {
+      "key": "web",
+      "label": "Web",
+      "items": [
+        "React"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "lang": "English",
+      "level": "C1"
+    },
+    {
+      "lang": "German",
+      "level": "B2",
+      "note": "DSD II certificate, B2/C1"
+    }
+  ],
+  "sailing": [
+    {
+      "fig": "3rd place",
+      "text": "29er EuroCup 2022",
+      "line": "3rd place, 29er EuroCup 2022"
+    },
+    {
+      "fig": "3×",
+      "text": "Czech Republic champion",
+      "line": "3× Czech Republic champion"
+    },
+    {
+      "fig": "2022",
+      "text": "Czech Junior Sailor of the Year",
+      "line": "Czech Junior Sailor of the Year 2022"
+    }
+  ],
+  "sailingNote": "Former competitive skiff sailor: teamwork, boat handling, race preparation, and performance improvement."
+}

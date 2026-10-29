@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lukáš Dadák — Software Engineer</title>
+<meta name="description" content="Software engineer and MSc student building LLM systems. Author of CACAO, an agentic CUDA kernel optimizer whose generated kernel outperformed the proposed llama.cpp kernel by up to 3×; building RAG features in production at Avenga. Background in GPU performance, systems programming and applied ML. Former competitive skiff sailor.">
+<link rel="canonical" href="https://YOUR-DOMAIN.example/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Lukáš Dadák — Software Engineer">
+<meta property="og:description" content="Software engineer and MSc student building LLM systems. Author of CACAO, an agentic CUDA kernel optimizer whose generated kernel outperformed the proposed llama.cpp kernel by up to 3×; building RAG features in production at Avenga. Background in GPU performance, systems programming and applied ML. Former competitive skiff sailor.">
+<meta property="og:url" content="https://YOUR-DOMAIN.example/">
+<meta property="og:image" content="https://YOUR-DOMAIN.example/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preload" href="fonts/JetBrainsMono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/JetBrainsMono-600.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/JetBrainsMono-400.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/JetBrainsMono-500.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/JetBrainsMono-600.woff2) format("woff2")}
+
+:root{--bg:#0a0a0a;--ink:#f2f2f2;--body:#b8b8b8;--muted:#7a7a7a;--rule:#232323;--max:880px;--label:170px;--nav:52px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--nav) + 24px);color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--body);font:400 15px/1.65 "JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{border-color:var(--ink)}
+p,dl,dd,dt{margin:0}
+ul{margin:0;padding:0;list-style:none}
+li{position:relative;padding-left:1.4em;margin-bottom:6px}
+li::before{content:"–";position:absolute;left:0;color:var(--muted)}
+li:last-child{margin-bottom:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.sep{color:var(--muted);margin:0 .6em}
+.muted{color:var(--muted)}
+
+nav{position:sticky;top:0;z-index:1;height:var(--nav);background:rgba(10,10,10,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+nav .wrap{height:100%;display:flex;align-items:center;gap:22px;font-size:13px}
+nav a{border:0;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+nav .name{color:var(--ink);font-weight:500}
+nav .nav-links{display:flex;gap:18px}
+nav .pdf{margin-left:auto}
+
+header{padding:88px 0 56px;border-bottom:1px solid var(--rule)}
+h1{margin:0 0 10px;font-size:clamp(32px,5.5vw,44px);font-weight:600;color:var(--ink);letter-spacing:-.01em;line-height:1.1}
+.tag{margin-bottom:28px;color:var(--body)}
+.tag b{color:var(--ink);font-weight:500}
+.lead{max-width:66ch;font-size:16px;line-height:1.65}
+.lead b{color:var(--ink);font-weight:600}
+.links{margin-top:28px;font-size:14px}
+
+main{padding-bottom:24px}
+section{display:grid;grid-template-columns:var(--label) 1fr;gap:0 28px;padding:36px 0;border-bottom:1px solid var(--rule)}
+section>h2{margin:0;font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.item+.item{margin-top:28px}
+h3{margin:0;font-size:16px;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h3 .dates{font-weight:400;font-size:13px;color:var(--muted);white-space:nowrap}
+.org{margin:2px 0 10px;color:var(--ink)}
+.meta{margin:2px 0 10px;font-size:13px;color:var(--muted)}
+.meta a{color:var(--muted)}
+.meta a:hover{color:var(--ink)}
+.kv{display:grid;grid-template-columns:200px 1fr;gap:0 16px;margin-bottom:7px}
+.kv:last-child{margin-bottom:0}
+dt{color:var(--muted)}
+dt.fig,dd b{color:var(--ink);font-weight:600}
+.lang{display:flex;gap:6px 32px;flex-wrap:wrap}
+.lang .kv{display:flex;gap:10px;margin:0}
+.school{color:var(--ink);font-weight:600}
+.degree{display:grid;grid-template-columns:44px 1fr auto;gap:0 14px;margin-top:6px}
+.deg{color:var(--ink);font-weight:500}
+.dates{color:var(--muted);font-size:13px}
+.note{margin-top:12px;font-size:13px;color:var(--muted)}
+
+footer{padding:24px 0 48px;font-size:12px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--ink)}
+
+@media (max-width:720px){
+  nav .nav-links{display:none}
+  header{padding:48px 0 40px}
+  .lead{font-size:15px}
+  section{grid-template-columns:1fr;gap:12px 0;padding:28px 0}
+  .kv{grid-template-columns:1fr;gap:0}
+  dt{font-size:12px}
+  .degree{grid-template-columns:44px 1fr}
+  .degree .dates{grid-column:2}
+  .lang{gap:6px 24px}
+  h3 .dates{white-space:normal}
+}
+
+@media print{
+  @page{size:A4;margin:10mm 12mm 9mm}
+  :root{--bg:#fff;--ink:#111;--body:#333;--muted:#666;--rule:#ddd}
+  html{color-scheme:light}
+  body{font-size:8.1pt;line-height:1.33;background:#fff}
+  .wrap{max-width:none;padding:0}
+  nav,footer,.links{display:none}
+  header{padding:0 0 7pt}
+  h1{font-size:20pt;margin-bottom:4pt}
+  .tag{margin-bottom:6pt;font-size:9.5pt}
+  .lead{max-width:none;font-size:8.1pt}
+  section{padding:5pt 0;gap:0 12pt;grid-template-columns:96pt 1fr;break-inside:avoid}
+  section>h2{font-size:7pt;margin-top:2pt}
+  h3{font-size:9.3pt}
+  h3 .dates,.meta,.dates,.note{font-size:7.6pt}
+  .item+.item{margin-top:7pt}
+  .org,.meta{margin-bottom:4pt}
+  li{margin-bottom:2pt}
+  .kv{grid-template-columns:118pt 1fr;margin-bottom:2pt}
+  .degree{margin-top:2pt}
+  .note{margin-top:5pt}
+  a{border:0;color:inherit}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">Lukáš Dadák</a>
+    <span class="nav-links"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a></span>
+    <a class="pdf" href="cv.pdf" download="Lukas_Dadak_CV.pdf">PDF</a>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <h1>Lukáš Dadák</h1>
+    <p class="tag"><b>Software Engineer</b><span class="sep">·</span>LLM Systems<span class="sep">·</span>GPU Performance</p>
+    <p class="lead"><b>Software engineer and MSc student building LLM systems.</b> Author of CACAO, an agentic CUDA kernel optimizer whose generated kernel outperformed the proposed llama.cpp kernel by up to 3×; building RAG features in production at Avenga. Background in GPU performance, systems programming and applied ML. Former competitive skiff sailor.</p>
+    <p class="links"><a href="cv.pdf" download="Lukas_Dadak_CV.pdf">Download PDF</a><span class="sep">·</span><a href="#" id="email" data-u="xadad.sakul" data-h="moc.liamg">Email</a><span class="sep">·</span><a href="https://github.com/lukdmine" rel="me">GitHub</a></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="experience">
+    <h2>Experience</h2>
+    <div>
+      <article class="item">
+        <h3>Software Engineer<span class="dates">Aug 2025 – Present</span></h3>
+        <p class="org">Avenga</p>
+        <ul><li>Maintained and refactored a React/TypeScript frontend codebase, including CSS cleanup and library rewrites.</li><li>Implemented RAG&#8209;based features and image&#8209;processing components.</li><li>Worked across frontend and AI/ML&#8209;related functionality in a production software environment.</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div>
+      <article class="item">
+        <h3>CACAO — CUDA Agentic Coding Autotuning Optimizer</h3>
+        <p class="meta">Bachelor thesis, June 2026 · ongoing research at FI MU<span class="sep">·</span><a href="https://github.com/lukdmine/CACAO">github.com/lukdmine/CACAO</a></p>
+        <ul><li>Agentic tree search where LLMs write CUDA kernels and their tuning spaces; validation, KTT autotuning and Nsight Compute profiling stay outside the model&#39;s control. Runs open&#8209;weight reasoning models unattended for up to 37 h.</li><li>Generated a fused Gated DeltaNet kernel for llama.cpp: 2.7–3.0× faster than the kernel then proposed for llama.cpp and ahead of vLLM&#39;s Triton kernel on an RTX 3090 (+5.5 % end&#8209;to&#8209;end prefill on Qwen3.8-27B); design adopted by the maintainer&#39;s fused kernel.</li><li>Scored 92–129 % of the best student kernel across six task/GPU cells of a GPU programming course (59–117 kernels each), ranking first on two, using an earlier version of the system and earlier open&#8209;weight models (Kimi k2.6, Qwen 3.5, GLM-5).</li></ul>
+      </article>
+      <article class="item">
+        <h3>Battery recharging optimization with solar panels</h3>
+        <p class="meta">Deployed in production</p>
+        <p>Modeled a battery charging strategy using machine learning and linear programming to optimize energy usage.</p>
+      </article>
+      <article class="item">
+        <h3>Neural network and CNN from scratch in Rust</h3>
+        <p class="meta">Coursework · MUNI FI</p>
+        <p>Implemented neural network and convolutional network components without ML or linear algebra libraries.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div>
+      <p class="school">Masaryk University, Faculty of Informatics</p>
+        <div class="degree"><span class="deg">MSc</span><span>Machine Learning and Artificial Intelligence</span><span class="dates">2026 – present</span></div>
+        <div class="degree"><span class="deg">BSc</span><span>Programming and Application Development</span><span class="dates">2023 – 2026</span></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+        <div class="kv"><dt>Languages</dt><dd>Python, TypeScript, C, Java</dd></div>
+        <div class="kv"><dt>LLM systems</dt><dd>agentic tool-use loops, LLM-driven code generation, RAG, validation and benchmarking of generated code</dd></div>
+        <div class="kv"><dt>GPU / Performance</dt><dd>CUDA, kernel optimization, autotuning (KTT), Nsight Compute, NVRTC</dd></div>
+        <div class="kv"><dt>Machine learning</dt><dd>PyTorch, computer vision, linear programming</dd></div>
+        <div class="kv"><dt>Web</dt><dd>React</dd></div>
+    </dl>
+  </section>
+
+  <section id="languages">
+    <h2>Languages</h2>
+    <dl class="lang">
+        <div class="kv"><dt>English</dt><dd><b>C1</b></dd></div>
+        <div class="kv"><dt>German</dt><dd><b>B2</b> <span class="muted">· DSD II certificate, B2/C1</span></dd></div>
+    </dl>
+  </section>
+
+  <section id="sailing">
+    <h2>Sailing</h2>
+    <div>
+      <dl>
+        <div class="kv"><dt class="fig">3rd place</dt><dd>29er EuroCup 2022</dd></div>
+        <div class="kv"><dt class="fig">3×</dt><dd>Czech Republic champion</dd></div>
+        <div class="kv"><dt class="fig">2022</dt><dd>Czech Junior Sailor of the Year</dd></div>
+      </dl>
+      <p class="note">Former competitive skiff sailor: teamwork, boat handling, race preparation, and performance improvement.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Lukáš Dadák</span>
+    <a href="https://github.com/lukdmine/cv">source</a>
+  </div>
+</footer>
+<script>
+(function(){var e=document.getElementById("email");if(!e)return;var r=function(x){return x.split("").reverse().join("")};
+e.addEventListener("click",function(ev){ev.preventDefault();var a=r(e.dataset.u)+"@"+r(e.dataset.h);e.href="mailto:"+a;e.textContent=a;location.href="mailto:"+a;});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "url": "https://YOUR-DOMAIN.example",
+  "repoUrl": "https://github.com/lukdmine/cv",
+  "fileStem": "Lukas_Dadak_CV",
+  "contact": {
+    "phone": false,
+    "email": "obfuscated",
+    "linkedin": ""
+  },
+  "wordDownload": false,
+  "_help": "contact.phone: true/false \u00b7 contact.email: 'obfuscated' (button, address assembled by JS) | 'plain' | 'none' \u00b7 contact.linkedin: your LinkedIn slug or '' \u00b7 wordDownload: offer cv.docx"
+}
